@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-I'm Anirudh Sharma — building AI-powered applications, security tooling, and sleek web platforms with a focus on clean architecture and reliable execution.<br><br>- 🛠️ Currently Building: A cybersecurity platform, a web-based social platform, and LLM-driven applications<br>- 🧠 Exploring: ML/DL, Neural Networks, Generative & Agentic AI, Cybersecurity, and Networking<br>- ⚡ What I Care About: Clean, bug-free code, visually appealing UI/UX, and shipping genuinely useful software<br>- 📫 Reach Me: [LinkedIn](https://www.linkedin.com/in/anirudh-sharma-1a3476277) • [anirudh100706.123@gmail.com](mailto:anirudh100706.123@gmail.com) • [quiet.quark1007@gmail.com](mailto:quiet.quark1007@gmail.com)
+I'm Anirudh Sharma — building AI-powered applications, security tooling, and sleek web platforms with a focus on clean architecture and reliable execution.<br><br>- Currently Building: A cybersecurity platform, a web-based social platform, and LLM-driven applications<br>- Exploring: ML/DL, Neural Networks, Generative & Agentic AI, Cybersecurity, and Networking<br>- What I Care About: Clean, bug-free code, visually appealing UI/UX, and shipping genuinely useful software<br>- Reach Me: [LinkedIn](https://www.linkedin.com/in/anirudh-sharma-1a3476277) • [anirudh100706.123@gmail.com](mailto:anirudh100706.123@gmail.com) • [quiet.quark1007@gmail.com](mailto:quiet.quark1007@gmail.com)
 
 
 ## 🌐 Socials:
